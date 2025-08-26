@@ -27,15 +27,15 @@ import (
 	"time"
 
 	"github.com/container-storage-interface/spec/lib/go/csi"
-	k8s "github.com/dell/csm-sharednfs/nfs/k8s"
-	"github.com/dell/gocsi"
-	csictx "github.com/dell/gocsi/context"
+	k8s "github.com/khareRajshree/csm-sharednfs/nfs/k8s"
+	"github.com/khareRajshree/gocsi"
+	csictx "github.com/khareRajshree/gocsi/context"
 	log "github.com/sirupsen/logrus"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/metadata"
 )
 
-//go:generate mockgen -destination=mocks/service.go -package=mocks github.com/dell/csm-sharednfs/nfs Service
+//go:generate mockgen -destination=mocks/service.go -package=mocks github.com/khareRajshree/csm-sharednfs/nfs Service
 type Service interface {
 	csi.ControllerServer
 	csi.IdentityServer

@@ -31,9 +31,9 @@ import (
 	"time"
 
 	"github.com/container-storage-interface/spec/lib/go/csi"
-	k8s "github.com/dell/csm-sharednfs/nfs/k8s"
-	"github.com/dell/csm-sharednfs/nfs/mocks"
-	"github.com/dell/csm-sharednfs/nfs/proto"
+	k8s "github.com/khareRajshree/csm-sharednfs/nfs/k8s"
+	"github.com/khareRajshree/csm-sharednfs/nfs/mocks"
+	"github.com/khareRajshree/csm-sharednfs/nfs/proto"
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
 	"google.golang.org/grpc/codes"

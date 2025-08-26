@@ -27,9 +27,9 @@ import (
 	"testing"
 	"time"
 
-	k8s "github.com/dell/csm-sharednfs/nfs/k8s"
-	"github.com/dell/csm-sharednfs/nfs/mocks"
-	"github.com/dell/csm-sharednfs/nfs/proto"
+	k8s "github.com/khareRajshree/csm-sharednfs/nfs/k8s"
+	"github.com/khareRajshree/csm-sharednfs/nfs/mocks"
+	"github.com/khareRajshree/csm-sharednfs/nfs/proto"
 	"go.uber.org/mock/gomock"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"

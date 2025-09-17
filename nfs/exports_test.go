@@ -25,7 +25,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/dell/csm-sharednfs/nfs/mocks"
+	"durghetest.cec.lab.emc.com/CSM/csm-sharednfs/nfs/mocks"
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
 )

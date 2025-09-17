@@ -18,7 +18,7 @@ package nfs
 
 import "syscall"
 
-//go:generate mockgen -destination=mocks/unmount.go -package=mocks github.com/dell/csm-sharednfs/nfs Unmounter
+//go:generate mockgen -destination=mocks/unmount.go -package=mocks durghetest.cec.lab.emc.com/CSM/csm-sharednfs/nfs Unmounter
 type Unmounter interface {
 	Unmount(target string, flag int) error
 }

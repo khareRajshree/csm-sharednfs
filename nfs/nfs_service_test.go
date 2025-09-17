@@ -27,9 +27,9 @@ import (
 	"testing"
 	"time"
 
-	k8s "github.com/dell/csm-sharednfs/nfs/k8s"
-	"github.com/dell/csm-sharednfs/nfs/mocks"
-	"github.com/dell/csm-sharednfs/nfs/proto"
+	k8s "durghetest.cec.lab.emc.com/CSM/csm-sharednfs/nfs/k8s"
+	"durghetest.cec.lab.emc.com/CSM/csm-sharednfs/nfs/mocks"
+	"durghetest.cec.lab.emc.com/CSM/csm-sharednfs/nfs/proto"
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
 	"google.golang.org/grpc"
